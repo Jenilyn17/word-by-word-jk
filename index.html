@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#293D32">
+  <title>Word by Word | Scripture Memory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="cross">✝</span>
+      <span>WORD BY WORD</span>
+    </div>
+    <div class="points-display">
+      <span>✦</span> <span id="total-points">0</span>
+    </div>
+  </header>
+
+  <!-- LEVEL MAP -->
+  <main id="map-screen" class="screen">
+    <div class="intro">
+      <p class="eyebrow">YOUR SCRIPTURE JOURNEY</p>
+      <h1>Grow in the Word.</h1>
+      <p>Each scroll reveals a new message.</p>
+    </div>
+
+    <div class="scroll-map">
+      <div class="scroll-top"></div>
+      <div id="level-list" class="level-list"></div>
+      <div class="scroll-bottom"></div>
+    </div>
+
+    <p class="map-footer">
+      One verse at a time. One truth at a time.
+    </p>
+  </main>
+
+  <!-- GAME SCREEN -->
+  <main id="game-screen" class="screen hidden">
+
+    <button class="back-button" id="back-button">
+      ← Scripture Journey
+    </button>
+
+    <div class="game-card">
+
+      <div class="verse-heading">
+        <p class="eyebrow">SCRIPTURE CHALLENGE</p>
+        <h1 id="verse-reference">John 3:16</h1>
+        <p>Find every letter. Complete every word.</p>
+      </div>
+
+      <div class="word-progress">
+        <div class="progress-heading">
+          <span>WORDS COMPLETED</span>
+          <span id="word-count">0 / 0</span>
+        </div>
+        <div class="progress-track">
+          <div id="word-progress-fill"></div>
+        </div>
+      </div>
+
+      <div id="verse-display" class="verse-display"></div>
+
+      <div class="basket-section">
+        <div class="basket-heading">
+          <span>YOUR BASKET</span>
+          <span id="letter-count">0 LETTERS</span>
+        </div>
+
+        <div class="basket">
+          <div id="basket-items" class="basket-items"></div>
+          <div class="basket-body">
+            <span>✦</span>
+            <span id="basket-word-count">0 WORDS</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lives-section">
+        <span>MISTAKES REMAINING</span>
+        <div id="lives"></div>
+      </div>
+
+      <div id="game-message" class="game-message" aria-live="polite">
+        Choose a letter to begin.
+      </div>
+
+      <div class="keyboard-section">
+        <p class="keyboard-label">CHOOSE A LETTER</p>
+        <div id="keyboard"></div>
+      </div>
+
+      <div class="game-actions">
+        <button id="restart-button" class="secondary-button">
+          ↻ Restart
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- WIN SCREEN -->
+  <main id="win-screen" class="screen hidden">
+    <div class="victory-card">
+
+      <div class="victory-symbol">✦</div>
+      <p class="eyebrow">SCRIPTURE COMPLETED</p>
+      <h1>Well done!</h1>
+      <p class="victory-subtitle">
+        You've completed another piece of Scripture.
+      </p>
+
+      <div class="revealed-scroll">
+        <div class="scroll-decoration">✦</div>
+        <h2 id="winning-reference">John 3:16</h2>
+        <p id="winning-verse"></p>
+        <div class="scroll-decoration">✦</div>
+      </div>
+
+      <div class="basket-victory">
+        <div class="full-basket">🍞 🐟 🍞</div>
+        <h2>Now go share it.</h2>
+        <p>
+          You've received the Word.
+          Now pass it on.
+        </p>
+      </div>
+
+      <div class="mission-verse">
+        <p class="eyebrow">YOUR NEXT MISSION</p>
+        <blockquote>
+          "You give them something to eat."
+        </blockquote>
+        <p class="citation">LUKE 9:13 · WORLD ENGLISH BIBLE</p>
+        <p class="mission-text">
+          You have something to share.
+          Take what you've learned and feed someone else with the Word.
+        </p>
+      </div>
+
+      <div class="victory-stats">
+        <div>
+          <strong id="earned-points">0</strong>
+          <span>POINTS EARNED</span>
+        </div>
+        <div>
+          <strong id="mistakes-made">0</strong>
+          <span>MISTAKES</span>
+        </div>
+      </div>
+
+      <button id="continue-button" class="primary-button">
+        Continue the Journey →
+      </button>
+
+      <button id="review-button" class="secondary-button">
+        Read This Verse Again
+      </button>
+
+    </div>
+  </main>
+
+  <!-- SCROLL TRANSITION -->
+  <div id="scroll-transition" class="scroll-transition hidden">
+    <div class="transition-scroll">
+      <span>✝</span>
+      <p>Another message awaits...</p>
+      <h2>Unroll the Word.</h2>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
